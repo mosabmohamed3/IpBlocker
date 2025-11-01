@@ -67,8 +67,20 @@ public class CountriesController(
 
     [HttpGet("blocked")]
     [ProducesResponseType(StatusCodes.Status200OK)]
-    public IActionResult GetBlockedCountries([FromQuery] GetAllBlockedCountriesFilter filter)
-        => Ok(_countryRepository.GetAllBlockedCountries(filter));
+    public IActionResult GetBlockedCountries(
+        [FromQuery] string? filter = null,
+        [FromQuery] int pageNumber = 1,
+        [FromQuery] int pageSize = 10)
+    {
+        var filterObj = new GetAllBlockedCountriesFilter
+        {
+            Filter = filter,
+            PageNumber = pageNumber,
+            PageSize = pageSize
+        };
+
+        return Ok(_countryRepository.GetAllBlockedCountries(filterObj));
+    }
 
     [HttpPost("temporal-block")]
     [ProducesResponseType(StatusCodes.Status201Created)]

@@ -24,14 +24,13 @@ public class CountryRepository : ICountryRepository
     {
         var query = _blockedCountries.Values.AsEnumerable();
 
-        var count = query.Count();
-
         if (!string.IsNullOrWhiteSpace(filter.Filter))
             query = _blockedCountries.Values
                     .Where(x =>
                             x.CountryCode.Contains(filter.Filter, StringComparison.OrdinalIgnoreCase) ||
                             x.CountryName.Contains(filter.Filter, StringComparison.OrdinalIgnoreCase));
 
+        var count = query.Count();
         var data = query
             .Skip((filter.PageNumber - 1) * filter.PageSize)
             .Take(filter.PageSize)

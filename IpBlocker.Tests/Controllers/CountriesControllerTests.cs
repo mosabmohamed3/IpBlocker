@@ -139,16 +139,17 @@ public class CountriesControllerTests
     public void GetBlockedCountries_WithNoFilter_ReturnsAllCountries()
     {
         // Arrange
-        var filter = new GetAllBlockedCountriesFilter { Filter = null, PageNumber = 1, PageSize = 10 };
+        var filterObj = new GetAllBlockedCountriesFilter { Filter = null, PageNumber = 1, PageSize = 10 };
         var expectedResponse = new IpBlocker.Helper.PaginatedResponse<IpBlocker.Models.DTOs.Responses.BlockedCountryDto>(
             new List<IpBlocker.Models.DTOs.Responses.BlockedCountryDto>(),
             0);
 
-        _countryRepositoryMock.Setup(x => x.GetAllBlockedCountries(filter))
+        _countryRepositoryMock.Setup(x => x.GetAllBlockedCountries(It.Is<GetAllBlockedCountriesFilter>(
+            f => f.Filter == null && f.PageNumber == 1 && f.PageSize == 10)))
             .Returns(expectedResponse);
 
         // Act
-        var result = _controller.GetBlockedCountries(filter);
+        var result = _controller.GetBlockedCountries(null, 1, 10);
 
         // Assert
         result.Should().BeOfType<OkObjectResult>();
