@@ -1,8 +1,10 @@
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IpBlocker", "IpBlocker.csproj", "{611B5B69-7D30-EAE3-7320-D5EA338A96BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IpBlocker.Tests", "IpBlocker.Tests\IpBlocker.Tests.csproj", "{6D2012A0-A238-4D14-9C0F-09D5BE100E7F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -14,6 +16,10 @@ Global
 		{611B5B69-7D30-EAE3-7320-D5EA338A96BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{611B5B69-7D30-EAE3-7320-D5EA338A96BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{611B5B69-7D30-EAE3-7320-D5EA338A96BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6D2012A0-A238-4D14-9C0F-09D5BE100E7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6D2012A0-A238-4D14-9C0F-09D5BE100E7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6D2012A0-A238-4D14-9C0F-09D5BE100E7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6D2012A0-A238-4D14-9C0F-09D5BE100E7F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
