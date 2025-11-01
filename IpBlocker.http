@@ -1,0 +1,6 @@
+@IpBlocker_HostAddress = http://localhost:5031
+
+GET {{IpBlocker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

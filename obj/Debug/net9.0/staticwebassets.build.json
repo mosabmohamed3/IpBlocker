@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Npw9GUUe5VQb+8TKO0Y9BqXylJjCraTPKpiUasvBGiI=",
+  "Source": "IpBlocker",
+  "BasePath": "_content/IpBlocker",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
